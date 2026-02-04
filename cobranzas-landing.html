@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw: La Máquina Predictiva de Cobranzas</title>
+    <style>
+        /* Variables de Estilo */
+        :root {
+            --bg-dark: #0a0a0a;
+            --card-bg: #1c1c2e;
+            --primary-accent: #ff4500; /* Rojo/Naranja de Alto Valor */
+            --secondary-accent: #00bcd4; /* Azul Neón (Inteligencia) */
+            --text-light: #f0f0f0;
+            --text-muted: #888;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(255, 69, 0, 0.1) 0%, rgba(0, 0, 0, 1) 70%), url('data-background.jpg'); /* Simulación de fondo de Data */
+            background-size: cover;
+            position: relative;
+        }
+        
+        .hero-content {
+            z-index: 10;
+            max-width: 900px;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 4.5em;
+            color: var(--secondary-accent);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(0, 188, 212, 0.8);
+        }
+
+        .hero h2 {
+            font-size: 2em;
+            color: var(--primary-accent);
+            margin-top: 0;
+            font-weight: 400;
+        }
+
+        /* CTA - Efecto WOW */
+        .cta-button {
+            display: inline-block;
+            padding: 20px 60px;
+            font-size: 1.8em;
+            font-weight: 800;
+            color: var(--bg-dark);
+            background-color: var(--primary-accent);
+            border: none;
+            border-radius: 50px;
+            text-decoration: none;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 50px;
+            transition: background-color 0.3s, transform 0.3s, box-shadow 0.5s;
+            box-shadow: 0 0 25px rgba(255, 69, 0, 0.9);
+            animation: breathe 2s infinite alternate; /* Animación de pulsación */
+        }
+        .cta-button:hover {
+            background-color: #ff6a24;
+            transform: scale(1.05);
+        }
+        @keyframes breathe {
+            from { box-shadow: 0 0 15px rgba(255, 69, 0, 0.6); }
+            to { box-shadow: 0 0 40px rgba(255, 69, 0, 1.0); }
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            text-align: center;
+        }
+        .features h2 {
+            color: var(--primary-accent);
+            font-size: 2.5em;
+            margin-bottom: 50px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            text-align: left;
+        }
+        .feature-item {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 3px solid var(--secondary-accent);
+        }
+        .feature-item h3 {
+            color: var(--secondary-accent);
+            font-size: 1.3em;
+        }
+        .feature-item p {
+            color: var(--text-muted);
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Su Riesgo Financiero ya es Visible.</h2>
+            <h1>MÁQUINA PREDICTIVA DE CARTERA</h1>
+            <h2>Deje de adivinar. Inicie la compra de cartera y el cobro basado en la Probabilidad de Pago (PDC) de la IA.</h2>
+            <a href="whatsapp://send?phone=+593999793094&text=Hola%2C%20quiero%20una%20demostración%20del%20Pitch%20de%20Cobranzas%20Predictivas%20con%20OpenClaw." class="cta-button">
+                SOLICITAR DEMO PREDICTIVA (WHATSAPP)
+            </a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>La Tríada de la Autonomía en Cobranzas</h2>
+            
+            <div class="feature-grid">
+                
+                <div class="feature-item">
+                    <h3>1. IA Predictiva de Riesgo</h3>
+                    <p>Valoración de paquetes de deuda con Machine Learning para calcular la **Probabilidad de Pago (PDC)** real por deudor, no por segmento. Compre la cartera correcta al precio justo.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h3>2. Cobro Multi-Canal Autónomo</h3>
+                    <p>OpenClaw automatiza el contacto, el pitch y el seguimiento por WhatsApp, Email y SMS. Sus agentes humanos solo negocian con los deudores pre-calificados con alta PDC.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h3>3. Arquitectura Abierta (Cero Fricción)</h3>
+                    <p>Integración nativa con su Core Bancario y sistemas de Data. No más exportación de archivos; la IA analiza sus datos en la fuente y se adapta a su flujo en tiempo real.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
